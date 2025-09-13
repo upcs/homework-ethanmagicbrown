@@ -1,3 +1,5 @@
+//Ethan Brown
+
 package com.Breakfast;
 
 import android.graphics.Canvas;
@@ -20,3 +22,4 @@ public class Eggs {
         canvas.drawCircle(cx,cy,rad, color);
     }
 }
+
