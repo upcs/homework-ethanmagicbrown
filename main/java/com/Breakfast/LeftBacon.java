@@ -1,3 +1,5 @@
+//Ethan Brown
+
 package com.Breakfast;
 
 import android.graphics.Canvas;
@@ -21,4 +23,5 @@ public class LeftBacon {
     public void draw(Canvas canvas){
         canvas.drawRect(rl,rt,rr,rb,color);
     }
+
 }
