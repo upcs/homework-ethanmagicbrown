@@ -1,3 +1,5 @@
+//Ethan Brown
+
 package com.Breakfast;
 
 import android.content.Context;
@@ -39,3 +41,4 @@ public class MyView extends SurfaceView{
     }
 
     }
+
