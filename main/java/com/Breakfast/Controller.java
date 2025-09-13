@@ -1,3 +1,5 @@
+//Ethan Brown
+
 package com.Breakfast;
 
 
@@ -38,4 +40,5 @@ public class Controller implements SeekBar.OnSeekBarChangeListener, View.OnClick
         num = num +1;
         bottomButton.setText("you clicked me "+num +" times!");
     }
+
 }
